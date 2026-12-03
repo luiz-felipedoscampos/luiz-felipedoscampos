@@ -1,16 +1,38 @@
-## Hi there 👋
+# Luiz Felipe dos Passos
 
-<!--
-**luiz-felipedoscampos/luiz-felipedoscampos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Suporte de TI · Redes · Automação de dados · Desenvolvimento web e mobile**
+📍 Betim, MG — Brasil
 
-Here are some ideas to get you started:
+Estudo Análise e Desenvolvimento de Sistemas e tenho cerca de 3 anos de prática em suporte técnico, redes e automação de dados fiscais. Gosto de transformar tarefa repetitiva em sistema.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| **Pontus** *(privado, em desenvolvimento)* | Sistema de ponto: app do colaborador com foto e localização, API e painel do administrador | NestJS · Prisma · PostgreSQL · Expo · React · Tauri |
+| **Gestiva** *(privado, em desenvolvimento)* | Gestão para pequenas empresas, com base multiempresa | Next.js · TypeScript · Tailwind · Supabase |
+| [**KARO**](https://github.com/luiz-felipedoscampos/karo_site) · [site](https://karo-site-xi.vercel.app) | Loja demonstrativa de perfumes, com preços validados no servidor e Pix de demonstração | HTML · CSS · JavaScript · Vercel Functions |
+| [**Bilhete Premiado**](https://sorteio-bilhete-premiado.vercel.app) | Sorteio por QR Code para roda de conversa sobre cibersegurança | JavaScript · Redis · Vercel |
+
+## 🛠️ Tecnologias
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+## 💼 Experiência
+
+- **Suporte técnico, redes e automação** — 3MS Contábil e Consultoria
+- **Instrutor de Tecnologia** — Projeto Mulheres Conectadas (05–07/2026)
+- **Instrutor voluntário de Excel** para pessoas com deficiência visual (02–03/2026)
+- **Fundador da NilasLab** — impressão 3D de brinquedos sensoriais, peças adaptadas e acessórios
+
+## 🎓 Formação
+
+- Análise e Desenvolvimento de Sistemas — Wyden/Newton Paiva (previsão 2028)
+- Técnico em Informática (previsão 2027)
