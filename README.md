@@ -9,6 +9,7 @@ Estudo Análise e Desenvolvimento de Sistemas e tenho cerca de 3 anos de prátic
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**NilasLab App**](https://github.com/luiz-felipedoscampos/app_nilas) | Catálogo de impressão 3D com cadastro, login e busca de CEP (trabalho da faculdade) | React Native · Expo · TypeScript · SQLite |
 | **Pontus** *(privado, em desenvolvimento)* | Sistema de ponto: app do colaborador com foto e localização, API e painel do administrador | NestJS · Prisma · PostgreSQL · Expo · React · Tauri |
 | **Gestiva** *(privado, em desenvolvimento)* | Gestão para pequenas empresas, com base multiempresa | Next.js · TypeScript · Tailwind · Supabase |
 | [**KARO**](https://github.com/luiz-felipedoscampos/karo_site) · [site](https://karo-site-xi.vercel.app) | Loja demonstrativa de perfumes, com preços validados no servidor e Pix de demonstração | HTML · CSS · JavaScript · Vercel Functions |
