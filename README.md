@@ -6,7 +6,7 @@ Sou de Betim (MG), estudo Análise e Desenvolvimento de Sistemas e tenho cerca d
 
 - [NilasLab App](https://github.com/luiz-felipedoscampos/app_nilas): catálogo de impressão 3D feito para a faculdade, com cadastro, login e busca de CEP. React Native, Expo e SQLite.
 - [KARO](https://github.com/luiz-felipedoscampos/karo_site) ([ver site](https://karo-site-xi.vercel.app)): loja demonstrativa de perfumes. O preço é calculado no servidor e o Pix é de demonstração.
-- [Calculadora e conversor](https://github.com/luiz-felipedoscampos/calculator_lu) ([ver site](https://calculator-lu.vercel.app)): JavaScript puro, com testes.
+- [Calculadora e conversor](https://github.com/luiz-felipedoscampos/calculator_lu) ([ver site](https://calculator-lu.vercel.app)): meu projeto simples em HTML, CSS e JavaScript.
 - [Bilhete Premiado](https://sorteio-bilhete-premiado.vercel.app): sorteio por QR Code para uma roda de conversa sobre cibersegurança.
 - Pontus (código privado, em desenvolvimento): sistema de ponto com app, API e painel do administrador.
 - Gestiva (código privado, em desenvolvimento): gestão para pequenas empresas.
