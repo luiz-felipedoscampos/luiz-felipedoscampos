@@ -14,6 +14,7 @@ Estudo Análise e Desenvolvimento de Sistemas e tenho cerca de 3 anos de prátic
 | **Gestiva** *(privado, em desenvolvimento)* | Gestão para pequenas empresas, com base multiempresa | Next.js · TypeScript · Tailwind · Supabase |
 | [**KARO**](https://github.com/luiz-felipedoscampos/karo_site) · [site](https://karo-site-xi.vercel.app) | Loja demonstrativa de perfumes, com preços validados no servidor e Pix de demonstração | HTML · CSS · JavaScript · Vercel Functions |
 | [**Bilhete Premiado**](https://sorteio-bilhete-premiado.vercel.app) | Sorteio por QR Code para roda de conversa sobre cibersegurança | JavaScript · Redis · Vercel |
+| [**Calculadora e Conversor**](https://github.com/luiz-felipedoscampos/calculator_lu) · [site](https://calculator-lu.vercel.app) | Calculadora e conversor de unidades, com testes automáticos | HTML · CSS · JavaScript |
 
 ## 🛠️ Tecnologias
 
