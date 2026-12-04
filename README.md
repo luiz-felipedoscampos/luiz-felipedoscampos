@@ -15,6 +15,7 @@ Estudo Análise e Desenvolvimento de Sistemas e tenho cerca de 3 anos de prátic
 | [**KARO**](https://github.com/luiz-felipedoscampos/karo_site) · [site](https://karo-site-xi.vercel.app) | Loja demonstrativa de perfumes, com preços validados no servidor e Pix de demonstração | HTML · CSS · JavaScript · Vercel Functions |
 | [**Bilhete Premiado**](https://sorteio-bilhete-premiado.vercel.app) | Sorteio por QR Code para roda de conversa sobre cibersegurança | JavaScript · Redis · Vercel |
 | [**Calculadora e Conversor**](https://github.com/luiz-felipedoscampos/calculator_lu) · [site](https://calculator-lu.vercel.app) | Meu projeto simples de calculadora e conversor | HTML · CSS · JavaScript |
+| [**Automação de Notas**](https://github.com/luiz-felipedoscampos/automacao-notas) | Script que junta notas em XML (dados fictícios) em uma planilha para Excel | Python |
 
 ## 🛠️ Tecnologias
 
