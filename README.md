@@ -13,6 +13,7 @@ Estudo Análise e Desenvolvimento de Sistemas e tenho cerca de 3 anos de prátic
 | **Pontus** *(privado, em desenvolvimento)* | Sistema de ponto: app do colaborador com foto e localização, API e painel do administrador | NestJS · Prisma · PostgreSQL · Expo · React · Tauri |
 | **Gestiva** *(privado, em desenvolvimento)* | Gestão para pequenas empresas, com base multiempresa | Next.js · TypeScript · Tailwind · Supabase |
 | [**KARO**](https://github.com/luiz-felipedoscampos/karo_site) · [site](https://karo-site-xi.vercel.app) | Loja demonstrativa de perfumes, com preços validados no servidor e Pix de demonstração | HTML · CSS · JavaScript · Vercel Functions |
+| [**RISK**](https://github.com/luiz-felipedoscampos/risk_git) · [site](https://pctudo-sistema.vercel.app) | Sistema de vendas para loja de peças de informática: vendas com vários produtos, baixa de estoque, aviso de estoque baixo, relatórios e painel (dados fictícios) | PHP · MySQL · HTML · CSS · JavaScript · Vercel |
 | [**Bilhete Premiado**](https://sorteio-bilhete-premiado.vercel.app) | Sorteio por QR Code para roda de conversa sobre cibersegurança | JavaScript · Redis · Vercel |
 | [**Calculadora e Conversor**](https://github.com/luiz-felipedoscampos/calculator_lu) · [site](https://calculator-lu.vercel.app) | Meu projeto simples de calculadora e conversor | HTML · CSS · JavaScript |
 | [**Automação de Notas**](https://github.com/luiz-felipedoscampos/automacao-notas) | Script que junta notas em XML (dados fictícios) em uma planilha para Excel | Python |
