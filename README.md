@@ -9,6 +9,7 @@ Estudo Análise e Desenvolvimento de Sistemas e tenho cerca de 3 anos de prátic
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**Dueto**](https://github.com/luiz-felipedoscampos/Git_dueto) · [site](https://dueto-sandy.vercel.app) | Jogos para dois online: um cria a sala, passa o código de 4 letras e o outro entra. 8 jogos, como Adedonha, Quiz Duelo, Batalha Naval e Ligue 4 | HTML · CSS · JavaScript · Supabase · Vercel |
 | [**NilasLab App**](https://github.com/luiz-felipedoscampos/app_nilas) | Catálogo de impressão 3D com cadastro, login e busca de CEP (trabalho da faculdade) | React Native · Expo · TypeScript · SQLite |
 | **Pontus** *(privado, em desenvolvimento)* | Sistema de ponto: app do colaborador com foto e localização, API e painel do administrador | NestJS · Prisma · PostgreSQL · Expo · React · Tauri |
 | **Gestiva** *(privado, em desenvolvimento)* | Gestão para pequenas empresas, com base multiempresa | Next.js · TypeScript · Tailwind · Supabase |
